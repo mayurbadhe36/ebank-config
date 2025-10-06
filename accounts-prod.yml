@@ -3,7 +3,7 @@ build:
   version: "1.0"
 
 accounts:
-  message: "Welcome to EBank accounts related prod APIs "
+  message: "Welcome to EBank accounts related production APIs "
   contactDetails:
     name: "Gaurav Bagul - Product Owner"
     email: "{cipher}872c6659717c0719bb44a8e3fb679f3281e95e329f8b96eef5b3da0bb729db45af608c1e31ad52581a5d2c3c71bf0efc"
