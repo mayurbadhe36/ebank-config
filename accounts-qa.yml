@@ -3,7 +3,7 @@ build:
   version: "2.0"
 
 accounts:
-  message: "Welcome to EBank accounts related QA APIs "
+  message: "Welcome to EBank accounts related QA- test APIs "
   contactDetails:
     name: "Sumeet Padekar - QA Lead"
     email: "{cipher}ec58d9e0c17531990bc56384dee6f0eeccfd1e854070af2df0662792f6aed26ae2925fbad26d3f2501c309c7f064717e"
