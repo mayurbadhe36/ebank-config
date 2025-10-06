@@ -6,6 +6,6 @@ accounts:
   message: "Welcome to EBank accounts related QA APIs "
   contactDetails:
     name: "Sumeet Padekar - QA Lead"
-    email: "sumeetpadekar1999@gmail.com"
+    email: "{cipher}ec58d9e0c17531990bc56384dee6f0eeccfd1e854070af2df0662792f6aed26ae2925fbad26d3f2501c309c7f064717e"
   onCallSupport:
     - (666) 265-3765
