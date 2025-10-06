@@ -6,7 +6,7 @@ accounts:
   message: "Welcome to EBank accounts related prod APIs "
   contactDetails:
     name: "Gaurav Bagul - Product Owner"
-    email: "gauravbagul2017@gmail.com"
+    email: "{cipher}872c6659717c0719bb44a8e3fb679f3281e95e329f8b96eef5b3da0bb729db45af608c1e31ad52581a5d2c3c71bf0efc"
   onCallSupport:
     - (+91) 9766797182
     - (236) 203-0384
